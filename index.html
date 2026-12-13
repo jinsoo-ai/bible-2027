@@ -775,7 +775,7 @@
 
     document.getElementById("actualPct").textContent = actualPct.toFixed(1) + "%";
     document.getElementById("actualBar").style.width = actualPct.toFixed(2) + "%";
-    document.getElementById("actualDetail").textContent = `${doneDays} / ${totalDays}일 · ${doneChapters} / ${totalChapters || 1189}장`;
+    document.getElementById("actualDetail").textContent = `${doneDays} / ${totalDays}일 · ${doneChapters} / ${(totalChapters || 1189).toLocaleString("ko-KR")}장`;
 
     document.getElementById("plannedPct").textContent = plannedPct.toFixed(1) + "%";
     document.getElementById("plannedBar").style.width = plannedPct.toFixed(2) + "%";
