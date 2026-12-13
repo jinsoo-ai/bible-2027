@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 성경 일년일독 (개역한글)</title>
+<meta name="description" content="2027년 평일 261일 연대기 성경 통독 — 개역한글 본문, 하루 요약, 깨달음·키워드 기록과 진도율. 기록은 내 폰 브라우저에만 저장됩니다.">
+<meta name="theme-color" content="#FAF7F0">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://jinsoo-ai.github.io/bible-2027/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2027 성경 일년일독">
+<meta property="og:title" content="2027 성경 일년일독 · 개역한글">
+<meta property="og:description" content="평일 261일 연대기 통독 계획과 개역한글 본문. 하루 요약 → 본문 읽기 → 깨달음·키워드 기록까지, 링크만 열면 내 폰에서 바로 시작됩니다.">
+<meta property="og:url" content="https://jinsoo-ai.github.io/bible-2027/">
+<meta property="og:image" content="https://jinsoo-ai.github.io/bible-2027/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 성경 일년일독 · 개역한글">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 성경 일년일독 · 개역한글">
+<meta name="twitter:description" content="평일 261일 연대기 통독 계획과 개역한글 본문. 나만의 진도·깨달음 기록.">
+<meta name="twitter:image" content="https://jinsoo-ai.github.io/bible-2027/og-image.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<style>
+  :root {
+    --bg: #FAF7F0;
+    --surface: #FFFFFF;
+    --surface-2: #F2ECE0;
+    --border: #E5DEC9;
+    --text: #1F1B16;
+    --muted: #6E6559;
+    --sage: #3C5A45;
+    --sage-soft: rgba(60, 90, 69, 0.12);
+    --gold: #B68228;
+    --gold-soft: rgba(182, 130, 40, 0.14);
+    --danger: #A63A3A;
+    --shadow: 0 2px 10px rgba(31, 27, 22, 0.05);
+    --radius: 14px;
+    --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: "Noto Serif KR", "Hahmlet", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --verse-size: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141311;
+      --surface: #1D1B18;
+      --surface-2: #26231E;
+      --border: #332E27;
+      --text: #EDE7DC;
+      --muted: #A39A8C;
+      --sage: #7DA88A;
+      --sage-soft: rgba(125, 168, 138, 0.16);
+      --gold: #DBA94C;
+      --gold-soft: rgba(219, 169, 76, 0.16);
+      --danger: #E07A7A;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  body {
+    padding-bottom: calc(28px + env(safe-area-inset-bottom));
+  }
+  .app-shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 14px 14px 0;
+  }
+
+  /* Header & Progress */
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 12px;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .hero-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .hero-sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .status-pill {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--sage-soft);
+    color: var(--sage);
+    white-space: nowrap;
+  }
+  .status-pill.behind {
+    background: var(--gold-soft);
+    color: var(--gold);
+  }
+  .progress-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 640px) {
+    .progress-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .prog-box {
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .prog-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 12.5px;
+    margin-bottom: 6px;
+  }
+  .prog-label { font-weight: 600; color: var(--text); }
+  .prog-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 700; }
+  .bar-track {
+    height: 8px;
+    background: var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.3s ease;
+  }
+  .bar-fill.actual { background: var(--sage); }
+  .bar-fill.planned { background: var(--gold); }
+  .prog-foot {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 5px;
+    font-family: var(--font-mono);
+  }
+  .hero-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-primary {
+    background: var(--sage);
+    color: #fff;
+    border-color: var(--sage);
+  }
+  @media (prefers-color-scheme: dark) {
+    .btn-primary { color: #111612; }
+  }
+
+  /* Nav tabs */
+  .tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+    background: var(--surface-2);
+    padding: 4px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    position: sticky;
+    top: 8px;
+    z-index: 20;
+    box-shadow: var(--shadow);
+  }
+  .tab-btn {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 8px 6px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: var(--font-sans);
+  }
+  .tab-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow);
+  }
+
+  /* Wide layout: split plan & reader */
+  .workspace {
+    display: block;
+  }
+  @media (max-width: 899px) {
+    .hide-mobile { display: none !important; }
+    body.tab-reader .hero,
+    body.tab-notes .hero {
+      display: none !important;
+    }
+  }
+  @media (min-width: 900px) {
+    .workspace.split {
+      display: grid;
+      grid-template-columns: 380px minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+    }
+    .tabs.mobile-only { display: none; }
+    .pane-plan.hide-mobile, .pane-reader.hide-mobile { display: block !important; }
+  }
+
+  /* Filters */
+  .filter-strip {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 8px;
+    min-width: 0;
+    scrollbar-width: none;
+  }
+  .filter-strip::-webkit-scrollbar { display: none; }
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    font-family: var(--font-sans);
+  }
+  .chip.active {
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+  }
+  .search-row {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .input {
+    width: 100%;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 8px 11px;
+    font-size: 13.5px;
+    font-family: var(--font-sans);
+    outline: none;
+  }
+  .input:focus { border-color: var(--sage); }
+
+  /* Day list */
+  .day-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  @media (min-width: 900px) {
+    .day-list {
+      max-height: 70vh;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+  }
+  .day-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 11px 13px;
+    cursor: pointer;
+    display: flex;
+    gap: 11px;
+    align-items: flex-start;
+    transition: border-color 0.15s;
+  }
+  .day-card.selected {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 1px var(--sage);
+  }
+  .day-card.done {
+    background: var(--surface-2);
+  }
+  .day-check {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    border: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    background: transparent;
+  }
+  .day-card.done .day-check {
+    background: var(--sage);
+    border-color: var(--sage);
+  }
+  @media (prefers-color-scheme: dark) {
+    .day-card.done .day-check { color: #111612; }
+  }
+  .day-meta {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 11.5px;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    flex-wrap: wrap;
+  }
+  .day-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin: 2px 0 3px;
+    color: var(--text);
+  }
+  .day-era {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .kw-row {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    margin-top: 5px;
+  }
+  .kw-badge {
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  /* Reader Pane */
+  .reader-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow);
+  }
+  .reader-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .reader-day-badge {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--sage);
+    background: var(--sage-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .reader-title {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 700;
+    margin: 6px 0 4px;
+  }
+  .summary-box {
+    background: var(--surface-2);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin: 10px 0 14px;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .summary-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 3px;
+  }
+  .font-controls {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+  .font-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 7px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .chapter-block {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+  .chapter-heading {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--sage);
+    margin: 0 0 10px;
+  }
+  .verse-line {
+    font-family: var(--font-serif);
+    font-size: var(--verse-size);
+    line-height: 1.78;
+    margin-bottom: 7px;
+    word-break: keep-all;
+  }
+  .verse-num {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-right: 6px;
+    vertical-align: 1px;
+  }
+
+  /* Journal section */
+  .journal-box {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 2px dashed var(--border);
+  }
+  .journal-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+  .preset-kws {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .kw-chip {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .kw-chip.on {
+    background: var(--gold-soft);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+  .textarea {
+    width: 100%;
+    min-height: 110px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+  }
+  .textarea:focus { border-color: var(--sage); background: var(--surface); }
+  .save-hint {
+    font-size: 12px;
+    color: var(--sage);
+    font-weight: 600;
+    margin-left: 8px;
+  }
+
+  /* Reflections tab */
+  .ref-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 14px;
+    margin-bottom: 9px;
+    cursor: pointer;
+  }
+  .ref-body {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 6px 0 0;
+    white-space: pre-wrap;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 36px 16px;
+    color: var(--muted);
+    font-size: 14px;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+  }
+
+  /* Standalone web additions */
+  .notes-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .notes-toolbar .spacer { flex: 1 1 auto; }
+  .notes-title { font-size: 14px; font-weight: 700; }
+  .notes-hint {
+    font-size: 12px;
+    line-height: 1.55;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(22px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 12px);
+    background: var(--text);
+    color: var(--bg);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 999px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    z-index: 100;
+    max-width: 86vw;
+    text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  .boot-error {
+    margin: 14px 0;
+    padding: 14px 16px;
+    border: 1px solid var(--danger);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--danger);
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  .site-footer {
+    max-width: 1180px;
+    margin: 18px auto 0;
+    padding: 0 14px;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--muted);
+    text-align: center;
+  }
+  .site-footer a { color: var(--sage); }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <div class="tabs mobile-only" id="mobileTabs">
+    <button class="tab-btn active" data-tab="plan" type="button">📅 일독 계획</button>
+    <button class="tab-btn" data-tab="reader" type="button">📖 말씀 읽기</button>
+    <button class="tab-btn" data-tab="notes" type="button">✨ 깨달음</button>
+  </div>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div>
+        <h1 class="hero-title">📖 2027 성경 일년일독</h1>
+        <div class="hero-sub">개역한글 · 평일 261일 연대기 통독 · 깨달음 &amp; 키워드 노트</div>
+      </div>
+      <div id="statusBadge" class="status-pill">불러오는 중...</div>
+    </div>
+
+    <div class="progress-grid">
+      <div class="prog-box">
+        <div class="prog-head">
+          <span class="prog-label">현재 진도율 (내 기록)</span>
+          <span id="actualPct" class="prog-val">0.0%</span>
+        </div>
+        <div class="bar-track"><div id="actualBar" class="bar-fill actual" style="width:0%"></div></div>
+        <div id="actualDetail" class="prog-foot">0 / 261일 · 0 / 1,189장</div>
+      </div>
+      <div class="prog-box">
+        <div class="prog-head">
+          <span class="prog-label">계획 진도율 (2027 평일)</span>
+          <span id="plannedPct" class="prog-val">0.0%</span>
+        </div>
+        <div class="bar-track"><div id="plannedBar" class="bar-fill planned" style="width:0%"></div></div>
+        <div id="plannedDetail" class="prog-foot">2027-01-01 시작 예정</div>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <button id="jumpNextBtn" class="btn btn-primary" type="button">다음 읽을 말씀 열기 →</button>
+      <button id="openReflectionsBtn" class="btn" type="button">✨ 깨달음 모아보기</button>
+      <button id="shareBtn" class="btn" type="button">🔗 링크 복사</button>
+    </div>
+    <div class="notes-hint" style="margin:10px 0 0;">내 체크·깨달음은 이 기기 브라우저에만 저장됩니다. 링크를 받은 사람도 각자 자기 기록으로 시작합니다.</div>
+  </section>
+
+  <div id="mainWorkspace" class="workspace split">
+    <!-- Left / Plan Pane -->
+    <div id="panePlan" class="pane-plan">
+      <div class="filter-strip" id="eraFilters"></div>
+      <div class="search-row">
+        <input id="planSearch" class="input" type="search" placeholder="성경 책, 날짜(03-15), 키워드 검색...">
+        <button id="statusFilterBtn" class="chip" type="button">전체</button>
+      </div>
+      <div id="dayList" class="day-list"></div>
+    </div>
+
+    <!-- Right / Reader & Reflections Pane -->
+    <div id="paneReader" class="pane-reader hide-mobile">
+      <div id="readerView" class="reader-card"></div>
+    </div>
+
+    <!-- Reflections Pane (shown when notes tab active) -->
+    <div id="paneNotes" class="hide-mobile" style="display:none">
+      <div class="notes-toolbar">
+        <span class="notes-title">✨ 나의 깨달음 노트</span>
+        <span class="spacer"></span>
+        <button id="backupBtn" class="btn" type="button">⬇️ 기록 백업</button>
+        <button id="restoreBtn" class="btn" type="button">⬆️ 복원</button>
+        <input id="restoreFile" type="file" accept="application/json,.json" style="display:none">
+      </div>
+      <p class="notes-hint">체크·키워드·깨달음은 이 기기 브라우저에만 저장됩니다(서버로 전송되지 않음). 기기를 바꾸거나 브라우저 데이터를 지우기 전에 <b>기록 백업</b>으로 파일을 받아 두세요.</p>
+      <div class="filter-strip" id="kwFilterStrip"></div>
+      <div id="reflectionsList"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    2027 성경 일년일독 · 개역한글 · 평일 261일 연대기 통독<br>
+    본문 데이터 <a href="https://github.com/yuhwan/Bible-krv" target="_blank" rel="noopener">yuhwan/Bible-krv</a> · 체크·키워드·깨달음은 이 브라우저에만 저장됩니다
+  </footer>
+</div>
+
+<script>
+(function() {
+  const PRESET_KEYWORDS = ["은혜", "믿음", "순종", "기도", "사랑", "회개", "지혜", "소망", "감사", "동행"];
+  const STORE_PREFIX = "bible2027_v1_day_";
+  const FONT_KEY = "bible2027_v1_font_size";
+  const days = []; // filled from data/plan.json at boot
+
+  let selectedDay = 1;
+  let activeTab = "plan"; // plan | reader | notes
+  let selectedEra = "all";
+  let statusFilter = "all"; // all | todo | done
+  let searchQuery = "";
+  let selectedKwFilter = "all";
+  const chapterCache = {};
+
+  // Restore saved font size
+  const savedFont = localStorage.getItem(FONT_KEY);
+  if (savedFont) {
+    document.documentElement.style.setProperty("--verse-size", savedFont + "px");
+  }
+
+  function getDayState(dayNum) {
+    try {
+      const raw = localStorage.getItem(STORE_PREFIX + dayNum);
+      if (!raw) return { checked: false, keywords: [], reflection: "" };
+      const parsed = JSON.parse(raw);
+      return {
+        checked: !!parsed.checked,
+        checkedAt: parsed.checkedAt || null,
+        keywords: Array.isArray(parsed.keywords) ? parsed.keywords : [],
+        reflection: typeof parsed.reflection === "string" ? parsed.reflection : ""
+      };
+    } catch (e) {
+      return { checked: false, keywords: [], reflection: "" };
+    }
+  }
+
+  function saveDayState(dayNum, st) {
+    localStorage.setItem(STORE_PREFIX + dayNum, JSON.stringify(st));
+  }
+
+  function getTodaySeoul() {
+    const now = new Date();
+    const fmt = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Seoul" });
+    return fmt.format(now); // YYYY-MM-DD
+  }
+
+  function updateProgressUI() {
+    const totalDays = days.length || 261;
+    let doneDays = 0;
+    let doneChapters = 0;
+    let totalChapters = 0;
+    let firstUnread = 1;
+    let foundUnread = false;
+
+    for (const d of days) {
+      totalChapters += d.chapter_count;
+      const st = getDayState(d.day);
+      if (st.checked) {
+        doneDays++;
+        doneChapters += d.chapter_count;
+      } else if (!foundUnread) {
+        firstUnread = d.day;
+        foundUnread = true;
+      }
+    }
+
+    const todayStr = getTodaySeoul();
+    let plannedDays = 0;
+    let plannedCh = 0;
+    for (const d of days) {
+      if (d.date <= todayStr) {
+        plannedDays++;
+        plannedCh += d.chapter_count;
+      }
+    }
+
+    const actualPct = totalDays ? (doneDays / totalDays) * 100 : 0;
+    const plannedPct = totalDays ? (plannedDays / totalDays) * 100 : 0;
+
+    document.getElementById("actualPct").textContent = actualPct.toFixed(1) + "%";
+    document.getElementById("actualBar").style.width = actualPct.toFixed(2) + "%";
+    document.getElementById("actualDetail").textContent = `${doneDays} / ${totalDays}일 · ${doneChapters} / ${totalChapters || 1189}장`;
+
+    document.getElementById("plannedPct").textContent = plannedPct.toFixed(1) + "%";
+    document.getElementById("plannedBar").style.width = plannedPct.toFixed(2) + "%";
+
+    const badge = document.getElementById("statusBadge");
+    if (todayStr < "2027-01-01") {
+      const diffMs = new Date("2027-01-01T00:00:00+09:00") - new Date(todayStr + "T00:00:00+09:00");
+      const dDay = Math.round(diffMs / 86400000);
+      document.getElementById("plannedDetail").textContent = `2027-01-01 시작 (D-${dDay})`;
+      if (doneDays > 0) {
+        badge.textContent = `미리 읽기 +${doneDays}일 ✨`;
+        badge.className = "status-pill";
+      } else {
+        badge.textContent = `2027년 시작 D-${dDay}`;
+        badge.className = "status-pill";
+      }
+    } else {
+      document.getElementById("plannedDetail").textContent = `${plannedDays} / ${totalDays}일 (${todayStr} 기준)`;
+      const diff = doneDays - plannedDays;
+      if (diff > 0) {
+        badge.textContent = `계획보다 ${diff}일 앞서가는 중 ✨`;
+        badge.className = "status-pill";
+      } else if (diff === 0) {
+        badge.textContent = "계획대로 순항 중";
+        badge.className = "status-pill";
+      } else {
+        badge.textContent = `계획보다 ${Math.abs(diff)}일 뒤처짐`;
+        badge.className = "status-pill behind";
+      }
+    }
+
+    const jumpBtn = document.getElementById("jumpNextBtn");
+    const targetDay = days.find(d => d.day === firstUnread);
+    jumpBtn.textContent = targetDay
+      ? `${firstUnread}일차 (${targetDay.title}) 열기 →`
+      : "1일차 열기 →";
+    jumpBtn.onclick = () => openDay(firstUnread);
+  }
+
+  function renderEraFilters() {
+    const strip = document.getElementById("eraFilters");
+    strip.innerHTML = "";
+    const eras = [["all", "전체 261일"]];
+    const seen = new Set();
+    for (const d of days) {
+      if (!seen.has(d.era_id)) {
+        seen.add(d.era_id);
+        eras.push([d.era_id, d.era_name]);
+      }
+    }
+    for (const [id, name] of eras) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip" + (selectedEra === id ? " active" : "");
+      b.textContent = name;
+      b.onclick = () => {
+        selectedEra = id;
+        renderEraFilters();
+        renderDayList();
+      };
+      strip.appendChild(b);
+    }
+  }
+
+  function renderDayList() {
+    const list = document.getElementById("dayList");
+    list.innerHTML = "";
+    const q = searchQuery.trim().toLowerCase();
+
+    const filtered = days.filter(d => {
+      if (selectedEra !== "all" && d.era_id !== selectedEra) return false;
+      const st = getDayState(d.day);
+      if (statusFilter === "done" && !st.checked) return false;
+      if (statusFilter === "todo" && st.checked) return false;
+      if (q) {
+        const hay = `${d.day}일차 ${d.date} ${d.title} ${d.era_name} ${st.keywords.join(" ")} ${st.reflection}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (filtered.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = "조건에 맞는 일자가 없어요.";
+      list.appendChild(empty);
+      return;
+    }
+
+    for (const d of filtered) {
+      const st = getDayState(d.day);
+      const card = document.createElement("div");
+      card.className = "day-card" + (st.checked ? " done" : "") + (d.day === selectedDay ? " selected" : "");
+      card.onclick = () => openDay(d.day);
+
+      const chk = document.createElement("div");
+      chk.className = "day-check";
+      chk.textContent = st.checked ? "✓" : "";
+      chk.onclick = (ev) => {
+        ev.stopPropagation();
+        const cur = getDayState(d.day);
+        cur.checked = !cur.checked;
+        cur.checkedAt = cur.checked ? new Date().toISOString() : null;
+        saveDayState(d.day, cur);
+        updateProgressUI();
+        renderDayList();
+        if (d.day === selectedDay) renderReader(d.day);
+      };
+
+      const body = document.createElement("div");
+      body.style.flex = "1";
+      body.style.minWidth = "0";
+
+      const meta = document.createElement("div");
+      meta.className = "day-meta";
+      meta.textContent = `DAY ${d.day} · ${d.date} (${d.weekday}) · ${d.chapter_count}장`;
+
+      const title = document.createElement("div");
+      title.className = "day-title";
+      title.textContent = d.title;
+
+      const era = document.createElement("div");
+      era.className = "day-era";
+      era.textContent = d.era_name + (st.reflection.trim() ? " · 📝 깨달음 있음" : "");
+
+      body.appendChild(meta);
+      body.appendChild(title);
+      body.appendChild(era);
+
+      if (st.keywords.length > 0) {
+        const kwRow = document.createElement("div");
+        kwRow.className = "kw-row";
+        for (const kw of st.keywords) {
+          const b = document.createElement("span");
+          b.className = "kw-badge";
+          b.textContent = "#" + kw;
+          kwRow.appendChild(b);
+        }
+        body.appendChild(kwRow);
+      }
+
+      card.appendChild(chk);
+      card.appendChild(body);
+      list.appendChild(card);
+    }
+  }
+
+  async function loadDayChapters(dayNum) {
+    if (chapterCache[dayNum]) return chapterCache[dayNum];
+    const res = await fetch(`data/days/day-${String(dayNum).padStart(3, "0")}.json`, { cache: "force-cache" });
+    if (!res.ok) throw new Error("Failed to load day");
+    const data = await res.json();
+    chapterCache[dayNum] = data;
+    return data;
+  }
+
+  function renderReader(dayNum) {
+    const container = document.getElementById("readerView");
+    const meta = days.find(d => d.day === dayNum);
+    if (!meta) {
+      container.innerHTML = "<div class='empty-state'>일자를 선택해 주세요.</div>";
+      return;
+    }
+
+    const st = getDayState(dayNum);
+    container.innerHTML = "";
+
+    // Top nav
+    const nav = document.createElement("div");
+    nav.className = "reader-nav";
+
+    const leftNav = document.createElement("div");
+    leftNav.style.display = "flex";
+    leftNav.style.gap = "6px";
+    leftNav.style.alignItems = "center";
+
+    const prevBtn = document.createElement("button");
+    prevBtn.type = "button";
+    prevBtn.className = "btn";
+    prevBtn.textContent = "← 이전";
+    prevBtn.disabled = dayNum <= 1;
+    prevBtn.onclick = () => openDay(dayNum - 1);
+
+    const nextBtn = document.createElement("button");
+    nextBtn.type = "button";
+    nextBtn.className = "btn";
+    nextBtn.textContent = "다음 →";
+    nextBtn.disabled = dayNum >= days.length;
+    nextBtn.onclick = () => openDay(dayNum + 1);
+
+    leftNav.appendChild(prevBtn);
+    leftNav.appendChild(nextBtn);
+
+    const fontCtrl = document.createElement("div");
+    fontCtrl.className = "font-controls";
+    const jumpJournalBtn = document.createElement("button");
+    jumpJournalBtn.type = "button";
+    jumpJournalBtn.className = "font-btn";
+    jumpJournalBtn.textContent = "✨ 깨달음";
+    jumpJournalBtn.onclick = () => {
+      const jb = document.getElementById("journalBox");
+      if (jb) jb.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    fontCtrl.appendChild(jumpJournalBtn);
+    for (const [label, size] of [["가-", 14], ["가", 16], ["가+", 19]]) {
+      const fb = document.createElement("button");
+      fb.type = "button";
+      fb.className = "font-btn";
+      fb.textContent = label;
+      fb.onclick = () => {
+        document.documentElement.style.setProperty("--verse-size", size + "px");
+        localStorage.setItem(FONT_KEY, String(size));
+      };
+      fontCtrl.appendChild(fb);
+    }
+
+    nav.appendChild(leftNav);
+    nav.appendChild(fontCtrl);
+    container.appendChild(nav);
+
+    // Day badge & title
+    const badge = document.createElement("span");
+    badge.className = "reader-day-badge";
+    badge.textContent = `DAY ${meta.day} · ${meta.date} (${meta.weekday}) · ${meta.era_name}`;
+    container.appendChild(badge);
+
+    const h2 = document.createElement("h2");
+    h2.className = "reader-title";
+    h2.textContent = meta.title;
+    container.appendChild(h2);
+
+    // Summary box
+    const sumBox = document.createElement("div");
+    sumBox.className = "summary-box";
+    const sumLbl = document.createElement("div");
+    sumLbl.className = "summary-label";
+    sumLbl.textContent = "오늘의 말씀 요약 (개역한글)";
+    const sumTxt = document.createElement("div");
+    sumTxt.textContent = meta.summary;
+    sumBox.appendChild(sumLbl);
+    sumBox.appendChild(sumTxt);
+    container.appendChild(sumBox);
+
+    // Scripture area
+    const scriptureWrap = document.createElement("div");
+    scriptureWrap.id = "scriptureWrap";
+    scriptureWrap.textContent = "개역한글 본문을 불러오는 중...";
+    scriptureWrap.style.color = "var(--muted)";
+    scriptureWrap.style.padding = "12px 0";
+    container.appendChild(scriptureWrap);
+
+    // Complete check button
+    const checkRow = document.createElement("div");
+    checkRow.style.marginTop = "18px";
+    const checkBtn = document.createElement("button");
+    checkBtn.type = "button";
+    checkBtn.className = "btn " + (st.checked ? "" : "btn-primary");
+    checkBtn.style.width = "100%";
+    checkBtn.style.justifyContent = "center";
+    checkBtn.style.padding = "12px";
+    checkBtn.textContent = st.checked ? "✓ 오늘 말씀 읽음 완료 (누르면 취소)" : "✓ 오늘 말씀 읽음 체크하기";
+    checkBtn.onclick = () => {
+      const cur = getDayState(dayNum);
+      const willCheck = !cur.checked;
+      cur.checked = willCheck;
+      cur.checkedAt = cur.checked ? new Date().toISOString() : null;
+      saveDayState(dayNum, cur);
+      updateProgressUI();
+      renderDayList();
+      renderReader(dayNum);
+      if (willCheck) {
+        setTimeout(() => {
+          const jb = document.getElementById("journalBox");
+          if (jb) jb.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 60);
+      }
+    };
+    checkRow.appendChild(checkBtn);
+    container.appendChild(checkRow);
+
+    // Journal: Keywords + Reflection
+    const jBox = document.createElement("div");
+    jBox.id = "journalBox";
+    jBox.className = "journal-box";
+
+    const jTitle = document.createElement("h3");
+    jTitle.className = "journal-title";
+    jTitle.textContent = "✨ 오늘의 깨달음 & 키워드";
+    jBox.appendChild(jTitle);
+
+    const kwWrap = document.createElement("div");
+    kwWrap.className = "preset-kws";
+
+    function renderKwChips() {
+      kwWrap.innerHTML = "";
+      const curState = getDayState(dayNum);
+      const allKws = [...new Set([...PRESET_KEYWORDS, ...curState.keywords])];
+      for (const kw of allKws) {
+        const c = document.createElement("button");
+        c.type = "button";
+        const isOn = curState.keywords.includes(kw);
+        c.className = "kw-chip" + (isOn ? " on" : "");
+        c.textContent = "#" + kw;
+        c.onclick = () => {
+          const latest = getDayState(dayNum);
+          if (latest.keywords.includes(kw)) {
+            latest.keywords = latest.keywords.filter(k => k !== kw);
+          } else {
+            latest.keywords.push(kw);
+          }
+          saveDayState(dayNum, latest);
+          renderKwChips();
+          renderDayList();
+        };
+        kwWrap.appendChild(c);
+      }
+    }
+    renderKwChips();
+    jBox.appendChild(kwWrap);
+
+    const customRow = document.createElement("div");
+    customRow.className = "search-row";
+    customRow.style.marginBottom = "10px";
+    const kwInput = document.createElement("input");
+    kwInput.type = "text";
+    kwInput.className = "input";
+    kwInput.placeholder = "직접 키워드 추가 (예: 십자가, 감사)...";
+    const kwAddBtn = document.createElement("button");
+    kwAddBtn.type = "button";
+    kwAddBtn.className = "btn";
+    kwAddBtn.textContent = "+ 추가";
+    function addCustomKw() {
+      const val = kwInput.value.trim().replace(/^#/, "");
+      if (!val) return;
+      const latest = getDayState(dayNum);
+      if (!latest.keywords.includes(val)) {
+        latest.keywords.push(val);
+        saveDayState(dayNum, latest);
+        renderKwChips();
+        renderDayList();
+      }
+      kwInput.value = "";
+    }
+    kwAddBtn.onclick = addCustomKw;
+    kwInput.onkeydown = (e) => {
+      if (e.key === "Enter") { e.preventDefault(); addCustomKw(); }
+    };
+    customRow.appendChild(kwInput);
+    customRow.appendChild(kwAddBtn);
+    jBox.appendChild(customRow);
+
+    const ta = document.createElement("textarea");
+    ta.className = "textarea";
+    ta.placeholder = "오늘 말씀을 읽고 마음에 와닿은 구절이나 깨달음, 기도 제목을 기록해 보세요.";
+    ta.value = st.reflection;
+    jBox.appendChild(ta);
+
+    const saveRow = document.createElement("div");
+    saveRow.style.marginTop = "8px";
+    saveRow.style.display = "flex";
+    saveRow.style.alignItems = "center";
+
+    const saveBtn = document.createElement("button");
+    saveBtn.type = "button";
+    saveBtn.className = "btn btn-primary";
+    saveBtn.textContent = "깨달음 저장";
+
+    const saveHint = document.createElement("span");
+    saveHint.className = "save-hint";
+
+    function persistReflection() {
+      const latest = getDayState(dayNum);
+      latest.reflection = ta.value;
+      saveDayState(dayNum, latest);
+      saveHint.textContent = "저장되었습니다 ✓";
+      setTimeout(() => { saveHint.textContent = ""; }, 2000);
+      renderDayList();
+    }
+    saveBtn.onclick = persistReflection;
+    ta.onblur = () => {
+      const latest = getDayState(dayNum);
+      if (latest.reflection !== ta.value) persistReflection();
+    };
+
+    saveRow.appendChild(saveBtn);
+    saveRow.appendChild(saveHint);
+    jBox.appendChild(saveRow);
+    container.appendChild(jBox);
+
+    // Fetch scripture text
+    loadDayChapters(dayNum).then(data => {
+      if (selectedDay !== dayNum) return;
+      scriptureWrap.innerHTML = "";
+      scriptureWrap.style.color = "var(--text)";
+      scriptureWrap.style.padding = "0";
+      for (const ch of data.chapters) {
+        const blk = document.createElement("div");
+        blk.className = "chapter-block";
+        const chH = document.createElement("h3");
+        chH.className = "chapter-heading";
+        chH.textContent = `${ch.book} ${ch.chapter}장`;
+        blk.appendChild(chH);
+
+        for (const v of ch.verses) {
+          const p = document.createElement("div");
+          p.className = "verse-line";
+          const num = document.createElement("span");
+          num.className = "verse-num";
+          num.textContent = v.verse;
+          const txt = document.createElement("span");
+          txt.textContent = v.text;
+          p.appendChild(num);
+          p.appendChild(txt);
+          blk.appendChild(p);
+        }
+        scriptureWrap.appendChild(blk);
+      }
+    }).catch(() => {
+      scriptureWrap.textContent = "본문을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.";
+    });
+  }
+
+  function renderReflectionsTab() {
+    const strip = document.getElementById("kwFilterStrip");
+    const list = document.getElementById("reflectionsList");
+    strip.innerHTML = "";
+    list.innerHTML = "";
+
+    const allKws = new Set();
+    const entries = [];
+    for (const d of days) {
+      const st = getDayState(d.day);
+      if (st.reflection.trim() || st.keywords.length > 0) {
+        entries.push({ day: d, state: st });
+        for (const kw of st.keywords) allKws.add(kw);
+      }
+    }
+
+    const filterItems = ["all", ...Array.from(allKws)];
+    for (const kw of filterItems) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip" + (selectedKwFilter === kw ? " active" : "");
+      b.textContent = kw === "all" ? `전체 (${entries.length})` : `#${kw}`;
+      b.onclick = () => {
+        selectedKwFilter = kw;
+        renderReflectionsTab();
+      };
+      strip.appendChild(b);
+    }
+
+    const shown = entries.filter(e =>
+      selectedKwFilter === "all" || e.state.keywords.includes(selectedKwFilter)
+    );
+
+    if (shown.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = "아직 기록된 깨달음이나 키워드가 없어요. 말씀을 읽고 첫 묵상을 남겨 보세요!";
+      list.appendChild(empty);
+      return;
+    }
+
+    for (const item of shown) {
+      const card = document.createElement("div");
+      card.className = "ref-card";
+      card.onclick = () => openDay(item.day.day);
+
+      const meta = document.createElement("div");
+      meta.className = "day-meta";
+      meta.textContent = `DAY ${item.day.day} · ${item.day.date} · ${item.day.title}`;
+
+      card.appendChild(meta);
+
+      if (item.state.keywords.length > 0) {
+        const kwRow = document.createElement("div");
+        kwRow.className = "kw-row";
+        for (const kw of item.state.keywords) {
+          const kb = document.createElement("span");
+          kb.className = "kw-badge";
+          kb.textContent = "#" + kw;
+          kwRow.appendChild(kb);
+        }
+        card.appendChild(kwRow);
+      }
+
+      if (item.state.reflection.trim()) {
+        const body = document.createElement("div");
+        body.className = "ref-body";
+        body.textContent = item.state.reflection;
+        card.appendChild(body);
+      }
+      list.appendChild(card);
+    }
+  }
+
+  function setTab(tab) {
+    activeTab = tab;
+    document.body.classList.remove("tab-plan", "tab-reader", "tab-notes");
+    document.body.classList.add("tab-" + tab);
+    for (const btn of document.querySelectorAll(".tab-btn")) {
+      btn.classList.toggle("active", btn.dataset.tab === tab);
+    }
+    const pPlan = document.getElementById("panePlan");
+    const pReader = document.getElementById("paneReader");
+    const pNotes = document.getElementById("paneNotes");
+    const ws = document.getElementById("mainWorkspace");
+
+    if (tab === "notes") {
+      ws.classList.remove("split");
+      pPlan.style.display = "none";
+      pReader.style.display = "none";
+      pNotes.style.display = "block";
+      pNotes.classList.remove("hide-mobile");
+      renderReflectionsTab();
+    } else {
+      ws.classList.add("split");
+      pNotes.style.display = "none";
+      pPlan.style.display = "";
+      pReader.style.display = "";
+      pPlan.classList.toggle("hide-mobile", tab !== "plan");
+      pReader.classList.toggle("hide-mobile", tab !== "reader");
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function openDay(dayNum) {
+    selectedDay = dayNum;
+    setTab("reader");
+    renderDayList();
+    renderReader(dayNum);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // Event wiring
+  for (const btn of document.querySelectorAll(".tab-btn")) {
+    btn.onclick = () => setTab(btn.dataset.tab);
+  }
+  document.getElementById("openReflectionsBtn").onclick = () => {
+    setTab(activeTab === "notes" ? "plan" : "notes");
+  };
+  document.getElementById("planSearch").oninput = (e) => {
+    searchQuery = e.target.value;
+    renderDayList();
+  };
+  document.getElementById("statusFilterBtn").onclick = (e) => {
+    if (statusFilter === "all") { statusFilter = "todo"; e.target.textContent = "미완료"; e.target.classList.add("active"); }
+    else if (statusFilter === "todo") { statusFilter = "done"; e.target.textContent = "완료됨"; e.target.classList.add("active"); }
+    else { statusFilter = "all"; e.target.textContent = "전체"; e.target.classList.remove("active"); }
+    renderDayList();
+  };
+
+  // ---- Toast ----
+  let toastEl = null;
+  let toastTimer = null;
+  function toast(msg) {
+    if (!toastEl) {
+      toastEl = document.createElement("div");
+      toastEl.className = "toast";
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    requestAnimationFrame(() => toastEl.classList.add("show"));
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2400);
+  }
+
+  // ---- Share link ----
+  document.getElementById("shareBtn").onclick = async () => {
+    const url = "https://jinsoo-ai.github.io/bible-2027/";
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: "2027 성경 일년일독 (개역한글)",
+          text: "평일 261일 연대기 성경 통독 계획이에요. 링크를 열면 각자 자기 기록으로 시작합니다.",
+          url
+        });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      toast("링크를 복사했어요. 카카오톡에 붙여 넣어 보내세요.");
+    } catch (e) {
+      window.prompt("아래 링크를 복사해 주세요", url);
+    }
+  };
+
+  // ---- Backup / restore ----
+  function collectAllRecords() {
+    const out = {};
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.indexOf(STORE_PREFIX) === 0) {
+        const day = k.slice(STORE_PREFIX.length);
+        try { out[day] = JSON.parse(localStorage.getItem(k)); } catch (e) {}
+      }
+    }
+    return out;
+  }
+
+  document.getElementById("backupBtn").onclick = () => {
+    const payload = {
+      app: "bible-2027",
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      font: localStorage.getItem(FONT_KEY) || null,
+      days: collectAllRecords()
+    };
+    const count = Object.keys(payload.days).length;
+    const blob = new Blob([JSON.stringify(payload, null, 1)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "성경일년일독-기록-" + getTodaySeoul() + ".json";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    toast(count ? count + "일치 기록을 파일로 저장했어요." : "저장된 기록이 없어 빈 백업 파일을 만들었어요.");
+  };
+
+  const restoreInput = document.getElementById("restoreFile");
+  document.getElementById("restoreBtn").onclick = () => restoreInput.click();
+  restoreInput.onchange = async () => {
+    const file = restoreInput.files && restoreInput.files[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const parsed = JSON.parse(text);
+      const src = parsed && parsed.days ? parsed.days : parsed;
+      if (!src || typeof src !== "object") throw new Error("형식이 올바르지 않아요");
+      const keys = Object.keys(src).filter(k => /^\d{1,3}$/.test(k));
+      if (!keys.length) throw new Error("복원할 기록을 찾지 못했어요");
+      const ok = window.confirm(keys.length + "일치 기록을 복원할까요?\n이 기기에 저장된 같은 날짜 기록은 백업 파일 내용으로 바뀝니다.");
+      if (!ok) return;
+      for (const k of keys) {
+        const v = src[k];
+        if (!v || typeof v !== "object") continue;
+        saveDayState(Number(k), {
+          checked: !!v.checked,
+          checkedAt: v.checkedAt || null,
+          keywords: Array.isArray(v.keywords) ? v.keywords.map(String) : [],
+          reflection: typeof v.reflection === "string" ? v.reflection : ""
+        });
+      }
+      if (parsed.font) {
+        document.documentElement.style.setProperty("--verse-size", String(parsed.font) + "px");
+        localStorage.setItem(FONT_KEY, String(parsed.font));
+      }
+      updateProgressUI();
+      renderDayList();
+      renderReader(selectedDay);
+      if (activeTab === "notes") renderReflectionsTab();
+      toast(keys.length + "일치 기록을 복원했어요.");
+    } catch (e) {
+      toast("복원하지 못했어요: " + (e.message || "파일을 읽을 수 없어요"));
+    } finally {
+      restoreInput.value = "";
+    }
+  };
+
+  // Boot
+  async function boot() {
+    try {
+      const res = await fetch("data/plan.json", { cache: "force-cache" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const plan = await res.json();
+      const list = (plan && plan.days) || [];
+      if (!list.length) throw new Error("계획 데이터가 비어 있습니다");
+      for (const d of list) days.push(d);
+    } catch (e) {
+      const ws = document.getElementById("mainWorkspace");
+      const box = document.createElement("div");
+      box.className = "boot-error";
+      box.textContent = "읽기 계획 데이터를 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 새로고침해 주세요. (" + (e.message || e) + ")";
+      ws.parentNode.insertBefore(box, ws);
+      document.getElementById("statusBadge").textContent = "불러오기 실패";
+      return;
+    }
+
+    const todayStr = getTodaySeoul();
+    const upcoming = days.find(d => d.date >= todayStr);
+    selectedDay = upcoming ? upcoming.day : days[days.length - 1].day;
+
+    updateProgressUI();
+    renderEraFilters();
+    renderDayList();
+    renderReader(selectedDay);
+  }
+  boot();
+})();
+</script>
+</body>
+</html>
